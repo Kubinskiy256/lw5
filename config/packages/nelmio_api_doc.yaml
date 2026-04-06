@@ -1,0 +1,30 @@
+nelmio_api_doc:
+    documentation:
+        info:
+            title: Memo API Service
+            description: REST API для работы с заметками
+            version: 1.0.0
+        servers:
+            - url: /api
+              description: Основной сервер API
+        components:
+            security_schemes:
+                ApiKey:
+                    type: apiKey
+                    in: header
+                    name: X-API-Key
+
+    areas:
+        path_patterns:
+            - ^/api(?!/doc$)
+        name_patterns:
+            - ^api
+
+    models:
+        use_jms: false
+
+    swagger_ui:
+        display_operation_id: true
+        default_models_expand_depth: 2
+        default_model_expand_depth: 2
+        doc_expansion: none
